@@ -1,0 +1,406 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="天枢智农智慧农业应用、AI病虫害识别、物联网感知与智能巡检机器人技术展示。"
+    >
+
+    <title>智慧农业应用 | 天枢智农</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 顶部导航 -->
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">✳</span>
+            <span>
+                天枢智农
+                <small>AIoT AGRICULTURE STUDIO</small>
+            </span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            aria-label="打开导航"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <nav class="nav">
+            <a href="index.html">首页</a>
+            <a class="active" href="智慧农业应用.html">智慧农业应用</a>
+            <a href="团队介绍.html">团队介绍</a>
+        </nav>
+
+        <a class="header-cta" href="团队介绍.html#contact">
+            联系合作 ↗
+        </a>
+    </header>
+
+    <main>
+        <!-- 页面主视觉 -->
+        <section class="page-hero">
+            <div class="section-kicker">
+                SMART AGRICULTURE / TECHNICAL SHOWCASE
+            </div>
+
+            <h1>
+                智能识别作物异常，<br>
+                <em>让数据赋能田间。</em>
+            </h1>
+
+            <p>
+                围绕农作物病虫害智能检测，整合 AI 视觉识别、物联网感知与智能装备方向，
+                展示项目方案、演示视频及阶段性研发成果。
+            </p>
+
+            <div class="hero-actions">
+                <a class="button primary" href="#video-showcase">
+                    观看双视频演示 ↗
+                </a>
+
+                <a class="button ghost" href="#project-assets">
+                    查看项目成果
+                </a>
+            </div>
+        </section>
+
+        <!-- 01 AI 病虫害智能识别
+        <section class="detail-section section-wrap" id="vision">
+            <div class="detail-number">01</div>
+
+            <div>
+                <div class="section-kicker">AI COMPUTER VISION</div>
+
+                <h2>AI 病虫害智能识别</h2>
+
+                <p>
+                    围绕农作物叶片、果实及植株图像，探索病虫害目标检测与分类方法。
+                    技术流程包括图像采集、数据标注、模型训练、模型推理与结果分析，
+                    为作物异常识别提供辅助。
+                </p>
+
+                <div class="chips">
+                    <span>图像采集</span>
+                    <span>数据标注</span>
+                    <span>目标检测</span>
+                    <span>模型推理</span>
+                </div>
+            </div>
+
+            <div class="detail-art vision-art">
+                <div class="scan-box"></div>
+                <span>AI VISION / 01</span>
+            </div>
+        </section>
+
+        <!-- 02 农业物联网感知
+        <section class="detail-section section-wrap reverse" id="iot">
+            <div class="detail-number">02</div>
+
+            <div>
+                <div class="section-kicker">INTERNET OF THINGS</div>
+
+                <h2>农业物联网感知</h2>
+
+                <p>
+                    通过传感器与联网终端采集农业环境及设备运行信息，
+                    为农业场景监测、数据记录和远程管理提供数据基础，
+                    逐步构建农业数据感知网络。
+                </p>
+
+                <div class="chips">
+                    <span>环境传感</span>
+                    <span>设备联网</span>
+                    <span>数据采集</span>
+                    <span>状态监测</span>
+                </div>
+            </div>
+
+            <div class="detail-art iot-art">
+                <div class="iot-node">IoT</div>
+                <span>SENSING / 02</span>
+            </div>
+        </section>
+ -->
+        <!-- 03 智能巡检装备
+        <section class="detail-section section-wrap" id="robotics">
+            <div class="detail-number">03</div>
+
+            <div>
+                <div class="section-kicker">INTELLIGENT EQUIPMENT</div>
+
+                <h2>智能巡检装备</h2>
+
+                <p>
+                    探索移动平台、边缘计算与视觉模组的协同应用，
+                    面向田间巡检场景，研究智能装备在作物图像采集与检测任务中的应用方式。
+                </p>
+
+                <div class="chips">
+                    <span>移动平台</span>
+                    <span>边缘计算</span>
+                    <span>视觉模组</span>
+                    <span>智能控制</span>
+                </div>
+            </div>
+
+            <div class="detail-art robot-mini">
+                <div>✣</div>
+                <span>ROBOTICS / 03</span>
+            </div>
+        </section> -->
+
+        <!-- 双视频演示 -->
+        <section class="video-showcase" id="video-showcase">
+            <div class="section-wrap">
+                <div class="section-kicker">
+                    DUAL-VIEW DEMONSTRATION
+                </div>
+
+                <h2>双视角视频协同演示</h2>
+
+                <p class="video-intro">
+                    通过两路视频展示机器人运行过程和后台数据采集与处理情况，
+                    点击“联调同步播放”可对齐两路视频进度并同步播放。
+                </p>
+
+                <div class="video-grid">
+                    <!-- 农业场景视频 -->
+                    <article class="video-card">
+                        <div class="video-heading">
+                            <span>视角一</span>
+                            <b>农业场景 / 作物检测演示</b>
+                        </div>
+
+                        <video
+                            id="agriVideo"
+                            controls
+                            preload="metadata"
+                            playsinline
+                        >
+                            <source
+                                src="热力图.mp4"
+                                type="video/mp4"
+                            >
+                            您的浏览器不支持视频播放。
+                        </video>
+
+                        
+                    </article>
+
+                    <!-- 机器人运行视频 -->
+                    <article class="video-card">
+                        <div class="video-heading">
+                            <span>视角二</span>
+                            <b>机器人 / 设备运行演示</b>
+                        </div>
+
+                        <video
+                            id="robotVideo"
+                            controls
+                            preload="metadata"
+                            playsinline
+                        >
+                            <source
+                                src="小车.mp4"
+                                type="video/mp4"
+                            >
+                            您的浏览器不支持视频播放。
+                        </video>
+                        
+                        <p>
+                            展示移动平台、设备运行或后台调试过程。
+                        </p>
+                    </article>
+                </div>
+
+                <!-- 视频同步控制 -->
+                <div class="sync-panel">
+                    <span id="syncStatus">
+                        双路视频可独立播放，也可进行同步联调。
+                    </span>
+
+                    <button
+                        class="button primary"
+                        id="syncPlay"
+                        type="button"
+                    >
+                        联调同步播放 ↗
+                    </button>
+
+                    <button
+                        class="button ghost dark-ghost"
+                        id="syncPause"
+                        type="button"
+                    >
+                        同步暂停
+                    </button>
+                </div>
+
+                <p class="notice">
+                    视频文件请放入网站根目录下的 videos 文件夹，
+                    并分别命名为 agriculture-demo.mp4、robot-demo.mp4。
+                </p>
+            </div>
+        </section>
+
+        <!-- 核心项目展示 -->
+        <section class="project-band" id="project-assets">
+            <div class="section-wrap project-layout">
+                <div>
+                    <div class="section-kicker">CORE PROJECT</div>
+
+                    <div class="project-tag">
+                        核心项目 · 研发探索
+                    </div>
+
+                    <h2>
+                        AI 病虫害<br>
+                        <em>智能检测机器人</em>
+                    </h2>
+
+                    <p>
+                        项目面向农作物病虫害巡检场景，
+                        探索结合摄像头图像采集、AI 视觉识别与移动机器人平台，
+                        辅助发现作物异常并记录检测信息。
+                    </p>
+
+                    <p class="notice">
+                        说明：本页面展示项目方向与阶段性探索。
+                        具体功能以实际研发进展为准，
+                        尚未确认落地的功能不作为已实现成果展示。
+                    </p>
+
+                    <a class="button primary" href="团队介绍.html#contact">
+                        交流合作 ↗
+                    </a>
+                </div>
+
+                <div class="robot-art">
+                    <div class="robot-ring"></div>
+                    <div class="robot-symbol">✣</div>
+
+                    <div class="robot-label">
+                        FIELD INTELLIGENCE<br>
+                        <b>AGRI ROBOTICS</b>
+                    </div>
+
+                    <span class="robot-coordinate">
+                        AI × IoT × AGRICULTURE
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 软件著作权成果 -->
+        <section class="copyright-section">
+            <div class="section-wrap">
+                <div class="section-kicker">
+                    SOFTWARE COPYRIGHT / PROJECT ASSETS
+                </div>
+
+                <h2>软件著作权成果</h2>
+
+                <p class="copyright-intro">
+                    展示团队已有的软件著作权登记证书，
+                    作为软件研发与成果积累的证明。
+                </p>
+
+                <div class="copyright-grid">
+                    <!-- 证书一 -->
+                    <article class="copyright-card">
+                        <a
+                            class="certificate-image"
+                            href="images/copyright-puojuezhe.webp"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            <img
+                                src="images/copyright-puojuezhe.webp"
+                                alt="破局者AIoT系统平台 V1.0 软件著作权登记证书"
+                            >
+                        </a>
+
+                        <div class="copyright-info">
+                            <span>SOFTWARE COPYRIGHT · 01</span>
+
+                            <h3>破局者AIoT系统平台 V1.0</h3>
+
+                            <p>计算机软件著作权登记证书</p>
+                        </div>
+                    </article>
+
+                    <!-- 证书二 -->
+                    <article class="copyright-card">
+                        <a
+                            class="certificate-image"
+                            href="images/copyright-display-platform.webp"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            <img
+                                src="images/copyright-display-platform.webp"
+                                alt="展示平台 V1.0 软件著作权登记证书"
+                            >
+                        </a>
+
+                        <div class="copyright-info">
+                            <span>SOFTWARE COPYRIGHT · 02</span>
+
+                            <h3>展示平台 V1.0</h3>
+
+                            <p>计算机软件著作权登记证书</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 页面底部引导 -->
+        <section class="application-bottom">
+            <div class="section-wrap">
+                <div class="section-kicker">NEXT STEP</div>
+
+                <h2>
+                    让技术在田间<br>
+                    <em>创造更多价值。</em>
+                </h2>
+
+                <a class="button primary" href="团队介绍.html#contact">
+                    联系工作室 ↗
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">✳</span>
+
+            <span>
+                天枢智农
+                <small>AIoT AGRICULTURE STUDIO</small>
+            </span>
+        </a>
+
+        <span>© 2026 AIoT 天枢智农工作室</span>
+
+        <div>
+            <a href="index.html">首页</a>
+            <a href="团队介绍.html">团队介绍</a>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
